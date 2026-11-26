@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atuendo · Armario Digital Grupo Uribe</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand-mark" href="#inicio" aria-label="Atuendo · Armario Digital Grupo Uribe, inicio">
+        <span>Atuendo · Armario Digital</span>
+        <span class="brand-mark__badge">Grupo Uribe</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#modulos">Módulos</a></li>
+          <li><a class="site-nav__link" href="#flujo-movil">Flujo móvil</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="site-main container">
+    <section id="inicio" class="hero" aria-labelledby="titulo-principal">
+      <p class="hero__eyebrow">Arquitectura Mobile-First</p>
+      <h1 id="titulo-principal" class="hero__title">Organiza tu armario y arma atuendos desde el móvil</h1>
+      <p class="hero__description">
+        Base inicial estructurada para navegar módulos y acciones clave en pantallas pequeñas con una sola mano, manteniendo contraste accesible y escalado progresivo hacia tablet y escritorio.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#modulos">Explorar módulos</a>
+        <a class="btn btn--secondary" href="#flujo-movil">Ver criterios UX</a>
+      </div>
+    </section>
+
+    <section id="modulos" class="modules-section" aria-labelledby="titulo-modulos">
+      <header class="section-header">
+        <h2 id="titulo-modulos" class="section-header__title">Módulos del armario digital</h2>
+        <p class="section-header__subtitle">
+          Estructura base lista para conectar las secciones o funcionalidades de <code>#modulos</code>.
+        </p>
+      </header>
+
+      <div class="modules-grid">
+        <article class="module-card">
+          <div class="module-card__body">
+            <span class="module-card__status">Listo para conectar</span>
+            <h3 class="module-card__title">Catálogo de prendas</h3>
+            <p class="module-card__text">
+              Consulta y organiza piezas por tipo o uso diario con tarjetas claras y controles táctiles amplios.
+            </p>
+          </div>
+          <div class="module-card__footer">
+            <a class="module-card__link" href="#modulos">Abrir módulo</a>
+          </div>
+        </article>
+
+        <article class="module-card">
+          <div class="module-card__body">
+            <span class="module-card__status">Listo para conectar</span>
+            <h3 class="module-card__title">Combinaciones y atuendos</h3>
+            <p class="module-card__text">
+              Agrupa prendas guardadas en conjuntos reutilizables sin depender de acciones ocultas bajo hover.
+            </p>
+          </div>
+          <div class="module-card__footer">
+            <a class="module-card__link" href="#modulos">Abrir módulo</a>
+          </div>
+        </article>
+
+        <article class="module-card">
+          <div class="module-card__body">
+            <span class="module-card__status">Listo para conectar</span>
+            <h3 class="module-card__title">Filtros y selección rápida</h3>
+            <p class="module-card__text">
+              Reduce la carga visual en pantalla móvil mostrando primero las opciones más frecuentes.
+            </p>
+          </div>
+          <div class="module-card__footer">
+            <a class="module-card__link" href="#modulos">Abrir módulo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="flujo-movil" class="hero" aria-labelledby="titulo-flujo">
+      <p class="hero__eyebrow">Criterios de interfaz</p>
+      <h2 id="titulo-flujo" class="hero__title">Diseño pensado para uso cotidiano en teléfono</h2>
+      <p class="hero__description">
+        Cada enlace y botón cumple con el mínimo táctil de 44px, tipografía base de 16px y variables centralizadas en <code>:root</code> para adaptar fácilmente los colores y fuentes exactos del kit de marca.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Atuendo · Armario Digital Grupo Uribe — Base HTML5 y CSS3 Mobile-First.</p>
+      <a class="module-card__link" href="#inicio">Volver arriba</a>
+    </div>
+  </footer>
+</body>
+</html>
