@@ -22,6 +22,11 @@
 
 ---
 
+### 🔗 Clase 7  10/12/2026
+👉 **[Ver Grabación y Resumen en Microsoft Teams](https://cesdenet-my.sharepoint.com/:v:/g/personal/syosa_cesde_net/IQB0Vx2UGNDGQ5yALSwXBvxzAZ1m1jLLhKrjGHSgXLJhu1g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=8naKU2)**
+
+---
+
 ###  Recomendaciones para el estudio de la sesión
 * **Visualización activa:** Te sugerimos tener tu entorno de desarrollo abierto para replicar los ejemplos de código mostrados durante la explicación.
 * **Apuntes:** Revisa la sección de chat y archivos compartidos en las evidencias, como guías y ejercicios de la semana.
